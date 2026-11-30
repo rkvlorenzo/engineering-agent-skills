@@ -23,6 +23,8 @@ You can also give the agent this README and ask it to choose a skill for your ta
 | [Analyze](skills/analyze/SKILL.md) | Investigate behavior, evaluate a function for improvements or optimizations, or check that project artifacts agree. |
 | [Code review](skills/code-review/SKILL.md) | Review local changes, including new files, for bugs, regressions, and missing tests. |
 | [Implement](skills/implement/SKILL.md) | Build and verify a concrete change from a request, spec, or approved plan. |
+| [Init FastAPI app](skills/init-fastapi-app/SKILL.md) | Scaffold a local FastAPI app with uv, a health endpoint, and a pytest smoke test. |
+| [Init React app](skills/init-react-app/SKILL.md) | Scaffold a local React app with Vite, TypeScript, npm, and Tailwind CSS. |
 | [Plan](skills/plan/SKILL.md) | Investigate an engineering request, write a spec, and produce an implementation plan. |
 | [QA](skills/qa/SKILL.md) | Create acceptance test cases and verify the finished behavior against them. |
 | [Refactor](skills/refactor/SKILL.md) | Find or apply structural improvements while preserving behavior. |
